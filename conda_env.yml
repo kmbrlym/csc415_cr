@@ -1,0 +1,29 @@
+name: rad
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - pytorch
+  - torchvision
+  - cudatoolkit=11.3
+  - absl-py
+  - pyparsing
+  - pillow
+  - pip
+  - pip:
+      - termcolor
+      - tensorboard
+      - imageio
+      - imageio-ffmpeg
+      - scikit-image
+      - tabulate
+      - gym
+      - git+https://github.com/denisyarats/dmc2gym.git
+      - matplotlib
+      - dm-control
+      - "mujoco<3.0"
+      - PyOpenGL
+      - PyOpenGL-accelerate

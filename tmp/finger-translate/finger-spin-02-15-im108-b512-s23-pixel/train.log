@@ -1,0 +1,4 @@
+{"episode_reward": 0.0, "episode": 1.0, "duration": 42.39112854003906, "step": 500}
+{"episode_reward": 0.0, "episode": 2.0, "duration": 2.047586441040039, "step": 1000}
+{"episode_reward": 0.0, "episode": 3.0, "batch_reward": 0.0015625, "critic_loss": 0.20198759140912442, "actor_loss": 0.23662596344947814, "actor_target_entropy": -2.0, "actor_entropy": 0.9958145618438721, "alpha_loss": 0.19689471125602723, "alpha_value": 0.09900636733874744, "duration": 74.14196538925171, "step": 1500}
+{"episode_reward": 2.0, "episode": 4.0, "batch_reward": 0.00078125, "critic_loss": 0.002500245813280344, "actor_loss": -0.49409741163253784, "actor_target_entropy": -2.0, "actor_entropy": 2.6460484981536867, "alpha_loss": 0.32503182291984556, "alpha_value": 0.09656189728839137, "duration": 104.37614941596985, "step": 2000}
